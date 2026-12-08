@@ -22,7 +22,7 @@ require (
 	github.com/sagernet/sing-tun v0.9.7-0.20261130044644-dcdf1d3ba7de
 	github.com/sagernet/sing-vmess v0.2.9-0.20261130040717-f97239c0f17e
 	github.com/shirou/gopsutil/v4 v4.26.11
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/net v0.63.0
 	golang.org/x/term v0.48.0
 	golang.zx2c4.com/wireguard/wgctrl v0.0.0-20241231184526-a9ab2273dd10
